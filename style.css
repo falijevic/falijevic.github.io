@@ -145,6 +145,9 @@ a:hover { text-decoration: underline; }
   border-radius: 22.5%;
   box-shadow: 0 0 0 0.5px var(--icon-ring), 0 2px 8px rgba(0, 0, 0, 0.12);
 }
+.app .icon { align-self: flex-start; border-radius: 22.5%; }
+.app .icon img { transition: transform 160ms var(--ease-out); }
+.app .icon:active img { transform: scale(0.97); }
 .app h3 {
   font: 600 1.3125rem/1.19 var(--font-display);
   letter-spacing: -0.015em;
@@ -191,6 +194,7 @@ footer a { color: var(--text); }
   .hero > * { animation: none; }
   .pill { transition: background-color 160ms ease; }
   .pill:active { transform: none; }
+  .app .icon:active img { transform: none; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .globalnav { background: var(--bg-alt); backdrop-filter: none; -webkit-backdrop-filter: none; }
