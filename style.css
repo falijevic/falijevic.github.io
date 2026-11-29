@@ -159,7 +159,7 @@ a:hover { text-decoration: underline; }
 }
 .app .desc { margin: 0; color: var(--text); font-size: 1.0625rem; max-width: 34ch; }
 .app .links {
-  display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap;
+  display: flex; gap: 0.75rem 1rem; align-items: center; flex-wrap: wrap;
   margin-top: auto; font-size: 0.9375rem;
 }
 
